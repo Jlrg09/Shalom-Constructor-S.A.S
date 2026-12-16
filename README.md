@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Portal corporativo Shalom Biladi
 
 Proyecto inicial basado en la maqueta corporativa. La página se sirve desde
@@ -261,3 +262,7 @@ La descarga pasa por `download.php`, que solo permite los documentos definidos
 en `includes/public_documents.php`. En ese mismo catálogo, las fechas de
 aprobación se mantienen como `null` hasta confirmar la fecha real; luego se
 registran con formato `YYYY-MM-DD`.
+=======
+# Shalom-Constructor-S.A.S
+Pagina corporativa de Shalom Biladi S.A.S
+>>>>>>> origin/main
